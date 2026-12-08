@@ -2,7 +2,7 @@
 
 Entrée : le retour du client (texte collé, mail, captures). S'il manque, le demander à Antoine en une phrase.
 
-Pourquoi cette fiche : appliquées une par une et à la lettre, les demandes du client finissent par rendre une page chargée, centrée et criarde, qu'il faut refaire. Tu juges chaque demande, et l'ensemble.
+Pourquoi cette fiche : appliquées une par une et à la lettre, les demandes du client finissent par casser la cohérence de la maquette, et il faut tout refaire. Tu juges chaque demande, et l'ensemble.
 
 **Ne modifie aucun fichier, aucune maquette et aucun artefact avant l'accord d'Antoine (étape 4).**
 
