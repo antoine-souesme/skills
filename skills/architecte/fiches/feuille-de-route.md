@@ -1,6 +1,6 @@
 # La feuille de route
 
-Fichier : `docs/ROADMAP.md`, ignoré par git. C'est ce que le développeur lit en premier pour proposer la suite, et où le graphiste et le développeur ajoutent les évolutions.
+Fichier : `docs/suivi/ROADMAP.md`, ignoré par git. C'est ce que le développeur lit en premier, et où le graphiste et le développeur ajoutent les évolutions.
 
 ```
 # Feuille de route <Projet>

@@ -22,7 +22,7 @@ Rien de commercial dans la spec : ni prix, ni « hors devis », ni décision d'A
 
 ## Inscrire la spec dans la feuille de route
 
-Ajoute une ligne à la feuille de route du projet (`docs/ROADMAP.md`, ou `docs/specs-initiales/ROADMAP.md` sur les anciens projets), dans la partie « Évolutions » (crée-la à la fin si elle n'existe pas), au format des autres lignes, sans numéro de bloc :
+Ajoute une ligne à la feuille de route du projet (`docs/suivi/ROADMAP.md`, ou `docs/specs-initiales/ROADMAP.md` sur les anciens projets), dans la partie « Évolutions » (crée-la à la fin si elle n'existe pas), au format des autres lignes, sans numéro de bloc :
 
 ```
 - [ ] **<Titre court>**

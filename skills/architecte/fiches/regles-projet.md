@@ -11,7 +11,6 @@ docs/specs-initiales/
 docs/specs/
 docs/suivi/
 docs/superpowers/
-docs/ROADMAP.md
 .claude/
 ```
 
@@ -62,12 +61,12 @@ On ne teste que ce qui est critique : <ce qui l'est pour ce projet, par exemple 
 
 ## Specs et suivi (hors dépôt)
 
-`docs/specs-initiales/`, `docs/specs/`, `docs/suivi/`, `docs/superpowers/` et `docs/ROADMAP.md` sont ignorés par git : ne jamais les commiter.
+`docs/specs-initiales/`, `docs/specs/`, `docs/suivi/` et `docs/superpowers/` sont ignorés par git : ne jamais les commiter.
 
 - Les specs initiales (`docs/specs-initiales/VV-BB-nom.md`, une par bloc) décrivent le travail à faire, pas le projet : un agent ne lit que celle de sa tâche, après `docs/specs-initiales/communs/`, qui décrit le projet. Elles ne changent plus après le démarrage.
 - Un encadré « Décision d'Antoine » en tête d'une spec l'emporte sur le reste de la spec.
-- Toute spec écrite ensuite (évolution, retour du client, demande d'Antoine) va dans `docs/specs/<nom>.md`, avec sa ligne dans la partie « Évolutions » de `docs/ROADMAP.md`, sans numéro de bloc. Sa branche est `feature/<nom>`.
-- À la fusion d'une PR dans `develop`, cocher sa ligne de `docs/ROADMAP.md` avec la date.
+- Toute spec écrite ensuite (évolution, retour du client, demande d'Antoine) va dans `docs/specs/<nom>.md`, avec sa ligne dans la partie « Évolutions » de `docs/suivi/ROADMAP.md`, sans numéro de bloc. Sa branche est `feature/<nom>`.
+- À la fusion d'une PR dans `develop`, cocher sa ligne de `docs/suivi/ROADMAP.md` avec la date.
 - Les points volontairement différés vont dans `docs/suivi/DETTE.md`, au format écrit en tête du fichier.
 
 Pas d'historique dans `docs/` : seulement ce qui sert au projet aujourd'hui. Les fichiers communs décrivent l'état actuel, sans date : quand une règle change, on remplace l'ancien texte.

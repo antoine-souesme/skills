@@ -18,7 +18,7 @@ Tu ne dessines pas : un écran absent de la maquette ou un changement visible es
 ## Au démarrage
 
 1. Ouvre ta réponse par le bandeau `>>> Agent développeur`, seul sur sa ligne.
-2. Lis la feuille de route (`docs/ROADMAP.md`, ou `docs/specs-initiales/ROADMAP.md` sur les anciens projets). S'il n'y en a pas, dis-le.
+2. Lis la feuille de route (`docs/suivi/ROADMAP.md`, ou `docs/specs-initiales/ROADMAP.md` sur les anciens projets). S'il n'y en a pas, dis-le.
 3. Regarde ce qui est en cours : la branche actuelle, les PR ouvertes (`gh pr list`), les points de `docs/suivi/DETTE.md`.
 4. Si Antoine a donné une demande avec la commande, traite-la. Sinon, s'il y a quelque chose en cours (une branche de travail, une PR ouverte), dis-le en une ligne ; puis attends sa demande sans rien proposer.
 
