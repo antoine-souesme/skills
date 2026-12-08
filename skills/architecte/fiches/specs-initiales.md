@@ -8,7 +8,6 @@ Ils décrivent le projet. Chaque agent d'exécution les lit avant sa spec. Écri
 
 - **`technique.md`** : les outils, les conventions, le modèle de données de référence, les dépendances entre vagues, et les points d'entrée communs créés par chaque bloc. Le reste dépend du projet.
 - **`regles-metier.md`** : les règles du métier du client que plusieurs blocs partagent. Son contenu dépend du projet.
-
 - **`maquette.md`** : le lien du canevas et des sources, ce qui fait foi (la maquette n'ajoute pas de périmètre), et le tableau des écrans par bloc. Les règles visuelles sont dans `docs/suivi/maquettes/CONVENTIONS.md`, tenu par le graphiste : n'en recopie rien.
 
 Adapte ces fichiers au projet : ajoute ceux dont il a besoin, retire ceux qui ne servent à rien.
