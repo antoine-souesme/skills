@@ -53,3 +53,16 @@ Rends le PDF en images et vérifie chaque page avant de le donner. Propose ensui
 ## Message d'envoi
 
 Pièces jointes : le contrat, le devis n°X, l'annexe à jour. Le message dit ce que reprend le contrat, ce qui change dans l'annexe le cas échéant, les points principaux (acompte, date visée, maquettes, garantie), et annonce la facture d'acompte après la signature.
+
+## PV de recette
+
+À la fin du développement, quand Antoine annonce que le site est prêt pour la recette, rédige `06-contrat/PV_RECETTE.md`, au vouvoiement :
+
+- les parties, et la référence du contrat, du devis et de l'annexe signés ;
+- la date de mise à disposition du site sur l'adresse de test, et la durée de recette prévue au contrat ;
+- ce qui est livré, vague par vague, avec les mots du devis (jamais « bloc » ni « vague ») ;
+- les réserves : anomalies mineures relevées par le client, qui ne bloquent pas la recette, avec la date de correction prévue ;
+- la phrase d'acceptation, la date de début de la garantie, et les cases de signature des deux parties.
+
+Relis-le contre le contrat signé (`fiches/relecture.md`), puis fais-en un PDF quand Antoine le valide. À la signature, note-la au journal et passe à la facture du solde (`fiches/facturation.md`).
+
