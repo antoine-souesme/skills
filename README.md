@@ -44,7 +44,7 @@ Quatre agents, chacun dans son métier. On appelle celui dont on a besoin par sa
 
 Les agents se consultent entre eux sans faire le travail des autres : le développeur commande un écran au graphiste, le graphiste demande au chargé d'affaires ce qui est dans le devis, le chargé d'affaires demande le découpage à l'architecte. Pour cela, chacun existe aussi comme agent (`agents/`) : `antoine:architecte`, `antoine:developpeur`, `antoine:graphiste`, `antoine:charge-affaires`.
 
-Le modèle et l'effort d'une commande valent pour le tour où elle est lancée. Pour garder l'agent et son modèle toute la session : `claude --agent antoine:architecte` (ou un autre).
+Le modèle et l'effort d'une commande valent pour le tour où elle est lancée.
 
 ## Skills inclus
 
