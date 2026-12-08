@@ -12,8 +12,9 @@ docs/specs/
 docs/suivi/
 docs/superpowers/
 docs/ROADMAP.md
-.claude/
 ```
+
+Ajoute le reste selon le projet, avec l'accord d'Antoine.
 
 ## `docs/suivi/DETTE.md`
 
@@ -56,7 +57,7 @@ Une branche `feature/<nom-de-la-spec>` par spec, créée depuis `develop`, et un
 
 ## Tests
 
-On ne teste que ce qui est critique : argent (paiements, droits, facturation), comptes et accès, données personnelles, et règles métier dont l'erreur serait grave. Pas de test pour la mise en page, les textes ou les animations. Aucun test ne vérifie une phrase ou un libellé : on vérifie l'effet (état en base, accès accordé ou refusé, montant, donnée absente). Un test fragile ou sans valeur est supprimé plutôt que réparé.
+On ne teste que ce qui est critique : <ce qui l'est pour ce projet, par exemple l'argent, les comptes et les accès, les données personnelles, les règles métier dont l'erreur serait grave>. Pas de test pour la mise en page, les textes ou les animations. Aucun test ne vérifie une phrase ou un libellé : on vérifie l'effet (état en base, accès accordé ou refusé, montant, donnée absente). Un test fragile ou sans valeur est supprimé plutôt que réparé.
 
 ## Specs et suivi (hors dépôt)
 

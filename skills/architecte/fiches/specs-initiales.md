@@ -6,8 +6,10 @@ Tout va dans `docs/specs-initiales/`, dossier ignoré par git. Les sources sont 
 
 Ils décrivent le projet. Chaque agent d'exécution les lit avant sa spec. Écris-les d'abord et fais-les valider par Antoine.
 
-- **`technique.md`** : les outils (tableau rôle → outil), les conventions (langue de l'interface et du code, montants, dates, sécurité, migrations, textes provisoires), git, tests et vérification, le glossaire et le modèle de données de référence, les dépendances entre vagues, les réglages administrables, les adresses des pages. Il fixe aussi les points d'entrée communs créés par chaque bloc.
-- **`regles-metier.md`** : les acteurs, les règles d'or, les prix du produit du client (exacts), les droits, les statuts, les notifications, la confidentialité.
+- **`technique.md`** : les outils, les conventions, le modèle de données de référence, les dépendances entre vagues, et les points d'entrée communs créés par chaque bloc. Le reste dépend du projet.
+- **`regles-metier.md`** : les règles du métier du client que plusieurs blocs partagent. Son contenu dépend du projet.
+
+Adapte ces fichiers au projet : ajoute ceux dont il a besoin, retire ceux qui ne servent à rien.
 - **`maquette.md`** : le lien du canevas et des sources, ce qui fait foi (la maquette n'ajoute pas de périmètre), et le tableau des écrans par bloc. Les règles visuelles sont dans `docs/suivi/maquettes/CONVENTIONS.md`, tenu par le graphiste : n'en recopie rien.
 
 ## 2. Une spec par bloc
@@ -19,13 +21,13 @@ Une spec ne décrit que son bloc. Elle contient, dans cet ordre :
 ```
 # Bloc V.B — <titre>
 
-> Vague V — <nom> · Dépend de : <blocs> · Maquette : <écrans et parties> · CDC : <§> · Décisions : <références>
+> Vague V — <nom> · Dépend de : <blocs> · Maquette : <écrans et parties> · Cahier des charges : <parties concernées>
 
 ## Pourquoi
 ## Objectifs
 ## Hors périmètre          ce qui ressemble à ce bloc mais va ailleurs, avec le bloc qui le fait
 ## À éviter absolument
-## Contraintes             outils, coquilles, points d'entrée communs à utiliser
+## Contraintes             outils et points d'entrée communs à utiliser
 ## Approches envisagées    s'il y a un vrai choix, et celle retenue
 ## Ce qui est décidé       parcours et comportement, règles, données, écrans, e-mails
 ## Laissé au développeur

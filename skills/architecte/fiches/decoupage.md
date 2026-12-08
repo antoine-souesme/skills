@@ -11,7 +11,7 @@ Un bloc deviendra une spec, puis un plan, puis une PR, menés par un seul agent 
 Un bon bloc :
 
 - livre quelque chose de vérifiable à la fin (un parcours qui marche, une règle testée, un écran conforme à sa maquette) ;
-- touche peu d'écrans : en général un à trois, ou une seule partie d'un gros écran (le haut et le bas de l'accueil font deux blocs) ;
+- touche peu d'écrans : en général un à trois, ou une seule partie d'un gros écran ;
 - a une seule responsabilité claire : un moteur de règles d'un côté, son interface de l'autre ;
 - dépend seulement de blocs placés avant lui ;
 - crée les points d'entrée communs (fonctions, tables, composants) que les blocs suivants réutiliseront, et le dit.
@@ -22,11 +22,11 @@ Coupe aussi quand un bloc mélange argent ou droits d'accès avec de l'interface
 
 **1 vague = un ensemble de blocs qui forment un tout logique**, dans l'ordre de construction. Chaque vague devient une ligne du devis : son nom doit être compris du client.
 
-- Commence par une vague « Fondations » : initialisation du projet, environnements et déploiement, envoi d'e-mails, identité visuelle, design system.
-- Puis les comptes et la sécurité, les référentiels, et les parcours dans l'ordre où l'utilisateur les vit.
+- Commence par une vague de fondations : ce dont tout le reste a besoin (initialisation, environnements, déploiement, et ce que le projet partage partout). Son contenu dépend du projet.
+- Puis les parcours dans l'ordre où l'utilisateur les vit, chaque vague ne dépendant que des précédentes.
 - Termine par « Recette et mise en production ».
-- Ce qui ne se voit pas (projet, environnements, base, comptes, paiement) se place tôt : ça peut démarrer pendant la validation des maquettes.
-- Nomme clairement une vague qui pourrait être mal comprise (par exemple « Offres publicitaires payantes pour les prestataires », pour qu'on ne croie pas qu'Antoine gère la publicité du client).
+- Ce qui ne se voit pas (projet, environnements, données, comptes) se place tôt : ça peut démarrer pendant la validation des maquettes.
+- Nomme clairement une vague qui pourrait être mal comprise par le client, pour qu'il ne croie pas qu'elle couvre plus ou autre chose que ce qui est prévu.
 
 ## Ce que tu rends
 

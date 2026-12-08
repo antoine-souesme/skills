@@ -19,7 +19,7 @@ Il te rend les blocs, numérotés N.n et regroupés en vagues, et ses questions.
 - Une partie « Questions » : celles auxquelles le cahier des charges répond déjà, puis les questions ouvertes, numérotées, y compris celles de l'architecte.
 - En fin de fichier, un tableau résumé : vague, nombre de blocs, total.
 
-Nomme clairement les vagues qui pourraient être mal comprises. Par exemple, une vague de publicité vendue aux prestataires s'appelle « Offres publicitaires payantes pour les prestataires », pour qu'on ne croie pas qu'Antoine gère la publicité du client.
+Nomme clairement les vagues qui pourraient être mal comprises, pour que le client ne croie pas qu'une vague couvre plus ou autre chose que ce qui est prévu.
 
 Le cadrage est interne : il peut parler de blocs et de vagues. Il ne part jamais tel quel chez le client.
 
