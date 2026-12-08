@@ -12,6 +12,7 @@ docs/specs/
 docs/suivi/
 docs/superpowers/
 docs/ROADMAP.md
+.claude/
 ```
 
 Ajoute le reste selon le projet, avec l'accord d'Antoine.
