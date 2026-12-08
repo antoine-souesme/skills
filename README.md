@@ -33,7 +33,7 @@ Pensez à augmenter `version` dans `.claude-plugin/plugin.json` à chaque public
 
 ## L'agence
 
-Quatre agents, chacun dans son métier. On appelle celui dont on a besoin par sa commande ; il se présente (`>>> Agent …`), lit l'état du travail et dit ce qui attend. Les règles communes sont dans `agence.md`.
+Quatre agents, chacun dans son métier. On appelle celui dont on a besoin par sa commande ; il se présente (`🎨 Agent graphiste`, par exemple), lit l'état du travail et attend la demande. Les règles communes sont dans `agence.md`.
 
 | Commande | Agent | Modèle | Rôle |
 | --- | --- | --- | --- |
