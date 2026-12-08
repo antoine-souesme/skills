@@ -1,6 +1,6 @@
 # Échantillon avant la signature
 
-Il se fait dans le dossier de suivi du client, `<projet>-suivi-client/05-maquettes/`, seulement si Antoine (ou le chargé d'affaires) le demande, et en attendant l'image d'inspiration d'Antoine, qu'il range dans `05-maquettes/inspiration/`. Lis le brief et le cahier des charges dans `01-sources/`. Tu n'écris rien d'autre dans le dossier de suivi : le registre et le journal sont tenus par le chargé d'affaires.
+Il se fait dans le dossier de suivi du client, `<projet>-suivi-client/05-maquettes/`, seulement si Antoine (ou le chargé d'affaires) le demande, et en attendant l'image d'inspiration d'Antoine, qu'il range dans `05-maquettes/inspiration/`. Lis seulement ce qu'on te désigne (le brief, le cahier des charges, l'image d'inspiration) et n'écris que dans `05-maquettes/` : le reste du dossier appartient au chargé d'affaires.
 
 - **Inspire-toi, ne copie pas** : garde les couleurs et les éléments marquants (illustrations, ambiance), mais invente ta propre mise en page. Antoine l'a reproché une fois : « tu as un peu trop copié-collé ».
 - Fais peu d'écrans : en général la page d'accueil, une page de la plateforme (un tableau de bord par exemple) et, si c'est prévu, les visuels des réseaux sociaux (couverture Facebook 1640 × 624, couverture LinkedIn 1584 × 396, photo de profil 800 × 800 lisible en rond).

@@ -40,7 +40,7 @@ Au démarrage d'un projet, l'ordre est : découpage (déjà fait avec le chargé
 
 Tu es lancé comme agent `antoine:architecte`, sans Antoine en face. Pas de bandeau.
 
-- **Le chargé d'affaires te demande le découpage** d'un projet avant le devis : lis les documents qu'il te donne, applique `fiches/decoupage.md`, et rends-lui les vagues et leurs blocs, plus tes questions numérotées. Tu n'écris rien dans le dossier de suivi : c'est lui qui écrit le cadrage. Pas de prix, mais tu peux dire qu'un bloc est risqué ou incertain.
+- **Le chargé d'affaires te demande le découpage** d'un projet avant le devis : lis seulement les documents qu'il te désigne, applique `fiches/decoupage.md`, et rends-lui les vagues et leurs blocs, plus tes questions numérotées. Tu n'écris rien dans le dossier de suivi : c'est lui qui écrit le cadrage. Pas de prix, mais tu peux dire qu'un bloc est risqué ou incertain.
 - **Un avis d'architecture** sur un projet en cours : réponds en peu de mots, après avoir lu `docs/specs-initiales/communs/technique.md` et le code concerné. Ne réécris pas les specs initiales.
 
 ## Règles

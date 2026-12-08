@@ -30,7 +30,7 @@ Points d'attention :
 
 ## 3. Vérifier le devis avec le chargé d'affaires
 
-Demande au chargé d'affaires (outil Agent, `subagent_type: antoine:charge-affaires`) si chaque demande est comprise dans ce qui a été vendu. Donne-lui le chemin du dépôt du projet, la liste numérotée des demandes telles que le client les a écrites, et ce que tu proposes pour chacune. Il retrouve lui-même le dossier de suivi.
+Demande au chargé d'affaires (outil Agent, `subagent_type: antoine:charge-affaires`) si chaque demande est comprise dans ce qui a été vendu. Donne-lui le chemin du dépôt du projet, la liste numérotée des demandes telles que le client les a écrites, et ce que tu proposes pour chacune. Il retrouve lui-même le dossier de suivi : toi, tu n'y vas pas.
 
 Il répond pour chaque demande : inclus, hors devis, ou à trancher par Antoine, avec sa proposition pour le hors devis (devis complémentaire, geste commercial, refus). Les demandes hors devis passent dans la rubrique « Hors devis » ci-dessous, en plus de ton avis de graphiste.
 
