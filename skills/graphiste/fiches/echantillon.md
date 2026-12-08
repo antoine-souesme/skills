@@ -1,8 +1,6 @@
-# Maquettes
+# Échantillon avant la signature
 
-## Échantillon avant la signature
-
-Seulement si Antoine le demande, et en attendant son image d'inspiration, qu'il range dans `05-maquettes/inspiration/`.
+Il se fait dans le dossier de suivi du client, `<projet>-suivi-client/05-maquettes/`, seulement si Antoine (ou le chargé d'affaires) le demande, et en attendant l'image d'inspiration d'Antoine, qu'il range dans `05-maquettes/inspiration/`. Lis le brief et le cahier des charges dans `01-sources/`. Tu n'écris rien d'autre dans le dossier de suivi : le registre et le journal sont tenus par le chargé d'affaires.
 
 - **Inspire-toi, ne copie pas** : garde les couleurs et les éléments marquants (illustrations, ambiance), mais invente ta propre mise en page. Antoine l'a reproché une fois : « tu as un peu trop copié-collé ».
 - Fais peu d'écrans : en général la page d'accueil, une page de la plateforme (un tableau de bord par exemple) et, si c'est prévu, les visuels des réseaux sociaux (couverture Facebook 1640 × 624, couverture LinkedIn 1584 × 396, photo de profil 800 × 800 lisible en rond).
@@ -11,8 +9,8 @@ Seulement si Antoine le demande, et en attendant son image d'inspiration, qu'il 
 - **Sois très clair sur le statut** : c'est un échantillon, pas une première proposition. Chaque écran de la plateforme aura sa propre maquette. L'identité visuelle reste modifiable et sera validée par le client avant tout démarrage. Écris-le sur la page de garde, dans le pied de page et dans le mail.
 - Avant qu'Antoine supprime l'artifact, récupère ses sources dans `05-maquettes/sources/` (fichiers de design, HTML autonomes, captures, script du PDF).
 
-Note au journal ce que le client a pensé de l'échantillon (par exemple « le client aime le style ») : c'est la base de la maquette complète.
+Dis à Antoine de noter au suivi, avec `/antoine:affaire`, ce que le client a pensé de l'échantillon (par exemple « le client aime le style ») : c'est la base de la maquette complète.
 
 ## Maquette complète
 
-Elle se fait dans le projet, après la signature, pas dans le dossier de suivi. Voir `fiches/passage-au-projet.md`. Note dans DEMANDES ce que le client a demandé de faire avec la maquette (visuels publicitaires, détails à arrêter à la validation d'un écran).
+Elle se fait dans le dépôt du projet, après la signature : voir `fiches/maquette.md`.

@@ -8,18 +8,22 @@
 
 ## Découper en blocs et en vagues
 
-Écris `02-cadrage/CADRAGE_V1.md` :
+Le découpage est le métier de l'architecte : demande-le-lui avec l'outil Agent (`subagent_type: antoine:architecte`). Donne-lui les chemins complets du brief, du cahier des charges remis en forme, des notes d'appel s'il y en a, et ce que tu sais déjà des choix d'Antoine. Il ne connaît rien de la conversation.
+
+Il te rend les blocs, numérotés N.n et regroupés en vagues, et ses questions. Tu ne changes pas son découpage : si Antoine veut le modifier, redemande-le à l'architecte.
+
+Écris ensuite `02-cadrage/CADRAGE_V1.md` :
 
 - Une partie « Comprendre le produit » : rôles, parcours, modèle économique.
-- **1 bloc = 1 session Claude Code** (spec, plan, implémentation). Un bloc doit tenir dans une session : découpe plus fin si besoin. Numérote les blocs N.n.
-- **1 vague = un ensemble de blocs qui forment un tout logique**, dans l'ordre de construction. Chaque vague deviendra une ligne du devis.
-- Commence par une vague « Fondations » (projet, environnements, déploiement, e-mails, identité visuelle, design system) et termine par « Recette et mise en production ».
-- Une partie « Questions » : celles auxquelles le cahier des charges répond déjà, puis les questions ouvertes, numérotées.
+- Les vagues et leurs blocs, tels que l'architecte les a rendus. **1 bloc = 1 session Claude Code** ; **1 vague = un ensemble de blocs qui forment un tout logique**, et chaque vague devient une ligne du devis.
+- Une partie « Questions » : celles auxquelles le cahier des charges répond déjà, puis les questions ouvertes, numérotées, y compris celles de l'architecte.
 - En fin de fichier, un tableau résumé : vague, nombre de blocs, total.
 
 Nomme clairement les vagues qui pourraient être mal comprises. Par exemple, une vague de publicité vendue aux prestataires s'appelle « Offres publicitaires payantes pour les prestataires », pour qu'on ne croie pas qu'Antoine gère la publicité du client.
 
 Le cadrage est interne : il peut parler de blocs et de vagues. Il ne part jamais tel quel chez le client.
+
+Quand une précision du client change le découpage (un bloc à ajouter, à scinder, à retirer), redemande l'avis de l'architecte avant de toucher aux vagues.
 
 ## Faire vivre le cadrage
 

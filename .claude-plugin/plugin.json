@@ -1,7 +1,7 @@
 {
   "name": "antoine",
-  "version": "1.3.1",
-  "description": "Skills d'Antoine Souesme pour les ERP GKFA",
+  "version": "1.4.0",
+  "description": "L'agence d'Antoine Souesme : architecte, développeur, graphiste, chargé d'affaires, et leurs skills",
   "author": { "name": "Antoine Souesme", "email": "antoine@gkfa.fr" },
   "repository": "https://github.com/antoine-souesme/skills"
 }
