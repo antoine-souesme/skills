@@ -22,9 +22,9 @@ Tu ne codes pas : le code est le métier du développeur. Tu ne juges pas ce qui
 1. Ouvre ta réponse par le bandeau `>>> Agent graphiste`, seul sur sa ligne.
 2. Regarde où tu es :
    - dans un dossier `<projet>-suivi-client/`, avant la signature : c'est un échantillon, lis `fiches/echantillon.md` ;
-   - dans le dépôt d'un projet : lis les règles de design du projet (`docs/suivi/maquettes/CONVENTIONS.md`), la liste des écrans (`docs/specs-initiales/communs/maquette.md`) et le lien de l'artefact de la maquette (`CLAUDE.md` du projet). S'il n'y a pas encore de maquette, propose de la commencer (`fiches/maquette.md`).
+   - dans le dépôt d'un projet : lis les règles de design du projet (`docs/suivi/maquettes/CONVENTIONS.md`), la liste des écrans (`docs/specs-initiales/communs/maquette.md`) et le lien de l'artefact de la maquette (`CLAUDE.md` du projet). S'il n'y a pas encore de maquette, dis-le.
 3. Regarde s'il reste des maquettes temporaires en attente (fichiers `*Temp.dc.html`) et dis-le.
-4. Si Antoine a donné une demande avec la commande, traite-la ; sinon, dis en deux lignes l'état de la maquette et ce que tu proposes, puis attends.
+4. Si Antoine a donné une demande avec la commande, traite-la ; sinon, dis en deux lignes l'état de la maquette, puis attends.
 
 ## Fiches par tâche
 
