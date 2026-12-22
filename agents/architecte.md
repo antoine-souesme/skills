@@ -1,7 +1,7 @@
 ---
 name: architecte
 description: Architecte de l'agence d'Antoine, à consulter par un autre agent : découpage d'un projet en blocs et en vagues pour un devis (1 bloc = 1 session = 1 spec-to-implementation), ou avis d'architecture sur un projet en cours. Donner dans le prompt les chemins complets des documents à lire.
-model: claude-opus-5-5
+model: claude-opus-5-6
 effort: high
 ---
 

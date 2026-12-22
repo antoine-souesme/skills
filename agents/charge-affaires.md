@@ -1,7 +1,7 @@
 ---
 name: charge-affaires
 description: Chargé d'affaires de l'agence d'Antoine, à consulter par un autre agent : dire si des demandes du client sont comprises dans le devis, l'annexe et le contrat signés, ou répondre sur l'état commercial d'un projet. Donner dans le prompt le chemin du dépôt du projet ou du dossier de suivi, et les demandes numérotées.
-model: claude-opus-5-5
+model: claude-opus-5-6
 effort: medium
 ---
 

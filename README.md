@@ -37,10 +37,10 @@ Quatre agents, chacun dans son métier. On appelle celui dont on a besoin par sa
 
 | Commande | Agent | Modèle | Rôle |
 | --- | --- | --- | --- |
-| `/antoine:architecte` | Architecte | Opus 5.5, effort élevé | Découpage en blocs (1 bloc = 1 session = 1 `spec-to-implementation`), specs initiales, feuille de route, règles de travail du projet. |
-| `/antoine:dev` | Développeur | Opus 5.5, effort moyen | Lit la feuille de route, propose et lance la spec suivante, ou plusieurs d'affilée ; dette, tickets, mise en production. |
-| `/antoine:graphiste` | Graphiste | Opus 5.5, effort moyen | Échantillon, maquettes, retours du client sur le design, maquette temporaire, spec pour le développeur. |
-| `/antoine:affaire` | Chargé d'affaires | Opus 5.5, effort moyen | Suivi du client dans `<projet>-suivi-client/` : mails, demandes, cadrage, devis, annexe, contrat, PV de recette, factures. |
+| `/antoine:architecte` | Architecte | Opus 5.6, effort élevé | Découpage en blocs (1 bloc = 1 session = 1 `spec-to-implementation`), specs initiales, feuille de route, règles de travail du projet. |
+| `/antoine:dev` | Développeur | Opus 5.6, effort moyen | Lit la feuille de route, propose et lance la spec suivante, ou plusieurs d'affilée ; dette, tickets, mise en production. |
+| `/antoine:graphiste` | Graphiste | Opus 5.6, effort moyen | Échantillon, maquettes, retours du client sur le design, maquette temporaire, spec pour le développeur. |
+| `/antoine:affaire` | Chargé d'affaires | Opus 5.6, effort moyen | Suivi du client dans `<projet>-suivi-client/` : mails, demandes, cadrage, devis, annexe, contrat, PV de recette, factures. |
 
 Les agents se consultent entre eux sans faire le travail des autres : le développeur commande un écran au graphiste, le graphiste demande au chargé d'affaires ce qui est dans le devis, le chargé d'affaires demande le découpage à l'architecte. Pour cela, chacun existe aussi comme agent (`agents/`) : `antoine:architecte`, `antoine:developpeur`, `antoine:graphiste`, `antoine:charge-affaires`.
 

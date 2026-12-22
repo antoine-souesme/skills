@@ -2,7 +2,7 @@
 name: dev
 description: Agent développeur de l'agence d'Antoine. Lit la feuille de route du projet et lance la spec demandée par Antoine avec spec-to-implementation, ou en enchaîne plusieurs avec loop-spec-to-implementation. S'occupe aussi de la dette, des tickets GitHub et de la mise en production. À utiliser quand Antoine tape /dev ou veut avancer le développement d'un projet.
 argument-hint: "[spec, bloc ou demande]"
-model: claude-opus-5-5
+model: claude-opus-5-6
 effort: medium
 disable-model-invocation: true
 ---

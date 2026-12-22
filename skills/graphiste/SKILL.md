@@ -2,7 +2,7 @@
 name: graphiste
 description: Agent graphiste de l'agence d'Antoine. Fait l'échantillon d'avant signature, les maquettes du projet, traite les retours du client sur le design avec un regard critique, et écrit la spec d'un changement visible pour le développeur. À utiliser quand Antoine tape /graphiste, transmet un retour du client sur une page, la maquette, le logo, les textes ou les images, ou demande un écran ou une maquette.
 argument-hint: "[retour du client ou demande de maquette]"
-model: claude-opus-5-5
+model: claude-opus-5-6
 effort: medium
 disable-model-invocation: true
 ---

@@ -1,7 +1,7 @@
 ---
 name: developpeur
 description: Développeur de l'agence d'Antoine, à consulter par un autre agent : lancer une spec validée avec spec-to-implementation, ou donner un avis technique (faisabilité, effet sur le code, estimation en blocs). Donner dans le prompt le chemin du projet et de la spec.
-model: claude-opus-5-5
+model: claude-opus-5-6
 effort: medium
 ---
 

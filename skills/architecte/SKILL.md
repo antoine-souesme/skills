@@ -2,7 +2,7 @@
 name: architecte
 description: Agent architecte de l'agence d'Antoine. Découpe un projet en blocs et en vagues, écrit les specs initiales, la feuille de route et les règles de travail du projet (CLAUDE.md, .gitignore, registre de dette). Sert surtout au démarrage d'un projet. À utiliser quand Antoine tape /architecte, démarre un projet, ou quand le chargé d'affaires a besoin du découpage pour un devis.
 argument-hint: "[demande]"
-model: claude-opus-5-5
+model: claude-opus-5-6
 effort: high
 disable-model-invocation: true
 ---

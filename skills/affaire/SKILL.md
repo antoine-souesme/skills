@@ -2,7 +2,7 @@
 name: affaire
 description: Agent chargé d'affaires de l'agence d'Antoine. Suit le client du premier brief jusqu'après la livraison, dans le dossier `<projet>-suivi-client/` : mails, registre des demandes, cadrage, devis, annexe, contrat, PV de recette, factures. Dit où en est l'affaire et ce qui attend Antoine. À utiliser quand Antoine tape /affaire ou parle de son client, d'un mail, d'un devis, d'un contrat ou d'une facture.
 argument-hint: "[question ou mail du client]"
-model: claude-opus-5-5
+model: claude-opus-5-6
 effort: medium
 disable-model-invocation: true
 ---
